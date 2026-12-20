@@ -18,6 +18,7 @@
 ## 主要実行コマンド
 ```bash
 npm run dev       # 開発サーバー（Vite）
+npm run gate      # 全ゲート（lint → typecheck → test(coverage) → build。CI と同じ順）
 npm test          # Vitest（src/lib の純ロジック中心）
 npm run lint      # oxlint
 npm run build     # tsc -b ＋ 本番ビルド（vite build）
